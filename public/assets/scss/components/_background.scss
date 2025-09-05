@@ -1,0 +1,65 @@
+@use '../utils' as *;
+
+/*----------------------------------------*/
+/*  2.6 Background
+/*----------------------------------------*/
+
+/* Neutral Backgrounds */
+.grey-bg {
+  background-color: var(--tp-grey-1, #f7f7f7); /* very light grey */
+}
+
+.grey-bg-2 {
+  background-color: var(--tp-grey-2, #eeeeee); /* soft grey */
+}
+
+.grey-bg-5 {
+  background-color: var(--tp-grey-5, #cccccc); /* mid grey */
+}
+
+.grey-bg-6 {
+  background-color: var(--tp-grey-6, #999999); /* darker grey */
+}
+
+.grey-bg-7 {
+  background-color: var(--tp-white-7, #fafafa); /* off white */
+}
+
+.grey-bg-8 {
+  background-color: var(--tp-grey-8, #666666); /* deep grey */
+}
+
+.grey-bg-9 {
+  background-color: var(--tp-grey-9, #444444); /* charcoal */
+}
+
+/* Core backgrounds */
+.white-bg {
+  background-color: var(--tp-common-white, #ffffff);
+}
+
+.black-bg {
+  background-color: var(--tp-common-black, #000000);
+}
+
+/* Accent backgrounds */
+.khaki-bg {
+  background-color: var(--tp-khaki-1, #f0e68c); /* khaki shade */
+}
+
+.green-dark-bg {
+  background-color: var(--tp-green-dark, #006400); /* deep green */
+}
+
+.theme-bg {
+  background-color: var(--tp-theme-primary, #3b82f6); /* modern blue */
+}
+
+/* Footer specific */
+[data-bg-color="footer-bg-grey"] {
+  background-color: var(--tp-footer-grey-1, #1f2937); /* dark grey for footer */
+}
+
+[data-bg-color="footer-bg-white"] {
+  background-color: var(--tp-common-white, #ffffff);
+}
