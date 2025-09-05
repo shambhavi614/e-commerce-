@@ -34,19 +34,11 @@ Other: Form validation, responsive design, clean codebase
 🎯 Advanced filters (size, color, pagination)
 
 🕒 Sale countdown timers to boost conversions
-
-🛠 Installation
-1. Clone the repository
-git clone https://github.com/Hamed-Hasan/shofy-Jewelry-ecommerce-client.git
-cd shofy-Jewelry-ecommerce-client
-
-2. Install dependencies
+ Install dependencies
 npm install
-
-3. Setup environment variables
+ Setup environment variables
 
 Create a .env.local file and add your API keys (MongoDB, Stripe, etc.).
-
-4. Build and run
+Build and run
 npm run build
 npm run dev
